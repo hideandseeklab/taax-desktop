@@ -1,1 +1,1 @@
-export const APP_NAME = 'DryRow'
+export const APP_NAME = 'taax'

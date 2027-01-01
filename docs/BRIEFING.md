@@ -2,7 +2,7 @@
 
 > English translation of the owner's original briefing. Later decisions are in `stage-1-plan.md`, which takes precedence where the two differ.
 
-Working name: **DryRow** (not final). Keep the application name in a single constant and do not spread it through the code, so that it is easy to change.
+Name: **taax**. The original briefing used the working name DryRow, and the owner chose taax on 2027-01-02. Keep the application name in a single constant and do not spread it through the code, so that it is easy to change.
 
 This document is the project reference. The project owner has approved its design. If any part conflicts with technical findings, explain the problem and ask; do not change the design silently.
 
@@ -111,4 +111,4 @@ Stop and ask if:
 - a native module is needed that makes installation on Windows difficult;
 - a feature outside the current stage appears to be mandatory.
 
-Decisions still open: the final name, the licence (proposed: Apache-2.0), and additional flagship features. None of the three blocks Stage 1.
+Decisions still open: the licence (proposed: Apache-2.0) and additional flagship features. Neither blocks Stage 1.

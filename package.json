@@ -1,17 +1,17 @@
 {
-  "name": "dbmon",
+  "name": "taax-desktop",
   "version": "1.0.0",
   "private": true,
   "license": "Apache-2.0",
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hideandseeklab/dbmon.git"
+    "url": "git+https://github.com/hideandseeklab/taax-desktop.git"
   },
   "bugs": {
-    "url": "https://github.com/hideandseeklab/dbmon/issues"
+    "url": "https://github.com/hideandseeklab/taax-desktop/issues"
   },
-  "homepage": "https://github.com/hideandseeklab/dbmon#readme",
+  "homepage": "https://github.com/hideandseeklab/taax-desktop#readme",
   "workspaces": [
     "packages/core",
     "packages/ui",
